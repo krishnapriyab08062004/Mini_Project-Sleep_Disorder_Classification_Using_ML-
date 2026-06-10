@@ -190,7 +190,6 @@ def register():
 
         if password != confirm:
             return render_template('register.html', error="Passwords do not match")
-
         # In your case, no database → simply proceed to login
         session['username'] = username
         return redirect(url_for('intro'))
